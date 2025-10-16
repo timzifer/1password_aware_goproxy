@@ -1,0 +1,21 @@
+server:
+  listen_address: ":8080"
+
+proxy:
+  cache_dir: "./cache"
+
+onepassword:
+  # Pfad zum op-CLI-Binary (optional; Standard: op bzw. op.exe)
+  binary: "op"
+  account: "my-account"
+  timeout: 10s
+
+repositories:
+  - host: "github.com"
+    module_prefix: "github.com/myorg/"
+    item: "Private Repo Token"
+    vault: "Engineering"
+    username_field: "username"
+    password_field: "password"
+    # Für persönliche Zugänge kann static_username genutzt werden, z.B. "git"
+    static_username: "git"
